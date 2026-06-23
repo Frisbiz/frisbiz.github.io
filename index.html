@@ -3,105 +3,93 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Frisbiz - Independent App Publisher</title>
+    <title>Frisbiz Apps</title>
     <meta name="description" content="Frisbiz builds small, practical mobile apps, including Quipi.">
-    <meta name="theme-color" content="#111827">
-    <meta property="og:title" content="Frisbiz">
-    <meta property="og:description" content="Independent app publisher building useful mobile tools.">
+    <meta name="theme-color" content="#f6f8fb">
+    <meta property="og:title" content="Frisbiz Apps">
+    <meta property="og:description" content="Small, practical mobile apps from Frisbiz.">
     <meta property="og:type" content="website">
     <link rel="icon" href="./favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./styles.css">
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="./index.html" aria-label="Frisbiz home">
-        <span class="brand-mark">F</span>
-        <span>Frisbiz</span>
-      </a>
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="Frisbiz home">Frisbiz</a>
       <nav aria-label="Site navigation">
-        <a href="#apps">Apps</a>
+        <a aria-current="page" href="./index.html">Apps</a>
+        <a href="#about">About</a>
         <a href="./support.html">Support</a>
         <a href="./privacy.html">Privacy</a>
       </nav>
     </header>
 
     <main>
-      <section class="hero" aria-labelledby="home-title">
-        <div class="hero-copy">
-          <p class="eyebrow">Independent app publisher</p>
-          <h1 id="home-title">Simple apps for everyday phone tasks.</h1>
-          <p class="lead">
-            Frisbiz builds focused mobile utilities that help people move, clean up, and use their digital stuff with less friction.
-          </p>
-          <div class="actions">
-            <a class="button primary" href="#apps">View apps</a>
-            <a class="button secondary" href="./support.html">Contact support</a>
+      <section class="intro" aria-labelledby="home-title">
+        <p class="kicker">Independent app publisher</p>
+        <h1 id="home-title">Frisbiz <span>Apps</span></h1>
+        <p class="tagline">Small, practical tools for everyday phone tasks.</p>
+        <p class="meta-line">1 app · Android first · Free to start · Support by email</p>
+      </section>
+
+      <nav class="filters" aria-label="App categories">
+        <a href="#apps">All</a>
+        <a href="#apps">Android</a>
+        <a href="#apps">Sticker tools</a>
+        <a href="#apps">Free</a>
+        <a href="#support">Support</a>
+      </nav>
+
+      <section id="apps" class="app-grid" aria-label="Frisbiz apps">
+        <article class="app-card featured">
+          <a class="app-card-link" href="https://frisbiz.github.io/quipi/" aria-label="Open Quipi app website">
+            <span class="app-icon quipi">Q</span>
+            <span class="app-copy">
+              <strong>Quipi</strong>
+              <span>Convert Telegram sticker packs into WhatsApp-ready packs</span>
+              <span class="tags">free · Android · stickers</span>
+            </span>
+          </a>
+        </article>
+
+        <article class="app-card muted" aria-label="More apps coming soon">
+          <div class="app-card-link">
+            <span class="app-icon future">+</span>
+            <span class="app-copy">
+              <strong>More apps</strong>
+              <span>New Frisbiz tools will show up here as they launch</span>
+              <span class="tags">planned · mobile · utilities</span>
+            </span>
           </div>
-        </div>
-
-        <div class="device-board" aria-label="Frisbiz app shelf">
-          <div class="rail-label">APP SHELF</div>
-          <article class="app-ticket">
-            <span class="app-icon">Q</span>
-            <div>
-              <h2>Quipi</h2>
-              <p>Telegram sticker packs to WhatsApp-ready packs.</p>
-            </div>
-          </article>
-          <article class="app-ticket muted-ticket">
-            <span class="app-icon pending">+</span>
-            <div>
-              <h2>More apps</h2>
-              <p>Future Frisbiz apps will live here.</p>
-            </div>
-          </article>
-        </div>
+        </article>
       </section>
 
-      <section id="apps" class="section" aria-labelledby="apps-title">
-        <div class="section-heading">
-          <p class="eyebrow">Current apps</p>
-          <h2 id="apps-title">Published by Frisbiz</h2>
-        </div>
-
-        <div class="app-grid">
-          <article class="app-card">
-            <div class="app-card-top">
-              <span class="app-icon large">Q</span>
-              <div>
-                <h3>Quipi</h3>
-                <p>Sticker pack converter</p>
-              </div>
-            </div>
-            <p>
-              Convert public Telegram sticker packs into WhatsApp-compatible sticker packs directly on your phone.
-            </p>
-            <div class="card-actions">
-              <a href="https://frisbiz.github.io/quipi/">App website</a>
-              <a href="https://frisbiz.github.io/quipi/privacy.html">Privacy policy</a>
-              <a href="https://frisbiz.github.io/quipi/support.html">Support</a>
-            </div>
-          </article>
-        </div>
+      <section id="about" class="info-section">
+        <h2>About</h2>
+        <ul class="link-list">
+          <li><strong>Frisbiz</strong> — Small independent app publisher focused on simple mobile utilities.</li>
+          <li><strong>Privacy</strong> — App-specific privacy policies, with minimal data collection where possible.</li>
+          <li><strong>Support</strong> — Help by email for bugs, privacy questions, and store requests.</li>
+        </ul>
       </section>
 
-      <section class="section split" aria-labelledby="support-title">
-        <div>
-          <p class="eyebrow">Support</p>
-          <h2 id="support-title">One place for app help.</h2>
-        </div>
-        <p>
-          For app support, privacy questions, or store-related requests, email
-          <a href="mailto:quipiapp@gmail.com">quipiapp@gmail.com</a>.
-        </p>
+      <section id="support" class="info-section">
+        <h2>More</h2>
+        <ul class="link-list compact">
+          <li><a href="https://frisbiz.github.io/quipi/">Quipi app website</a> — Details and links for Quipi.</li>
+          <li><a href="https://frisbiz.github.io/quipi/privacy.html">Quipi privacy policy</a> — App-specific privacy details.</li>
+          <li><a href="./support.html">Support</a> — Contact Frisbiz for help.</li>
+          <li><a href="./privacy.html">Privacy index</a> — Privacy links for Frisbiz apps.</li>
+        </ul>
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer class="footer">
       <span>&copy; 2026 Frisbiz.</span>
-      <a href="./support.html">Support</a>
-      <a href="./privacy.html">Privacy</a>
-      <a href="https://frisbiz.github.io/quipi/">Quipi</a>
+      <nav aria-label="Footer navigation">
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="https://github.com/Frisbiz">GitHub</a>
+      </nav>
     </footer>
   </body>
 </html>
